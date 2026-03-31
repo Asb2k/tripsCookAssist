@@ -1,10 +1,9 @@
 
---  Localization and menu
 Hooks:Add("LocalizationManagerPostInit", "cookAssist_Localization", function(loc)
     loc:load_localization_file(cookAssist._path .. "menu/localization.json")
 end)
 
--- Set boolean values 
+-- Set bools 
 local function SetBool(key, item)
     cookAssist._data[key] = item:value() == "on"
     cookAssist:Save()
@@ -23,7 +22,7 @@ MenuCallbackHandler.fogRemoverCallback = function(self, item)
     SetBool("no_fog", item)
 end
 
--- Menu initialization
+-- Menu init
 Hooks:Add("MenuManagerInitialize", "cookAssistMenu", function(menu_manager)
     cookAssist:Load()
     MenuHelper:LoadFromJsonFile(
