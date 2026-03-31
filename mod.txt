@@ -1,0 +1,14 @@
+{
+	"name" : "Trip's Meth",
+	"description": "Prints correct cooking ingredient in chat during cook off, rats day 1, and border crystals.",
+	"author" : "Trip",
+	"contact" : "http://steamcommunity.com/id/0m9",
+	"version" : "1.0",
+	"blt_version" : "2",
+	"hooks" : 
+	[
+		{"hook_id" : "lib/managers/dialogmanager", "script_path" : "core/cookAssist.lua"},
+		{"hook_id" : "lib/managers/menumanager", "script_path" : "core/cookAssist.lua"}, 
+		{"hook_id": "lib/managers/mission/elementblurzone", "script_path" : "core/fogRemover.lua"}
+	]
+}
