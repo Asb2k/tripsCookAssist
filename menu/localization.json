@@ -1,0 +1,13 @@
+{
+    "cookAssistTitle" : "Trip's Cook Assist",
+    "cookAssistDescription" : "Options for Trip's Cook Assist",
+    
+	"cookAssistToggle" : "Enabled",
+    "cookAssistToggleDesc" : "Enable correct ingredient message",
+    
+	"chatMessageToggle" : "Local Only",
+    "chatMessageToggleDesc" : "Enabled: Only you see ingredient | Disabled: All players shown correct ingredient",
+	
+	"fogRemoverToggle": "Remove Cooking Fog",
+	"fogRemoverToggleDesc": "Disables fog around the cooking area (Must be enabled before mission start)"
+}

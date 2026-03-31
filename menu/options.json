@@ -1,0 +1,35 @@
+{
+	"menu_id": "cookAssistMenu",
+	"parent_menu_id": "blt_options",
+	"title": "cookAssistTitle",
+	"description": "cookAssistDescription",
+	"items": [
+		{
+			"type": "toggle",
+			"id": "cookAssistToggleID",
+			"title": "cookAssistToggle",
+			"description": "cookAssistToggleDesc",
+			"callback": "cookAssistCallback",
+			"value": "cookAssistEnabled",
+			"default_value": "on"
+		},
+		{
+			"type": "toggle",
+			"id": "chatMessage",
+			"title": "chatMessageToggle",
+			"description": "chatMessageToggleDesc",
+			"callback": "chatMessageCallback",
+			"value": "systemMsg",
+			"default_value": "off"
+		},
+		{
+			"type": "toggle",
+			"id": "fogRemover",
+			"title": "fogRemoverToggle",
+			"description": "fogRemoverToggleDesc",
+			"callback": "fogRemoverCallback",
+			"value": "no_fog",
+			"default_value": "on"
+		}
+	]
+}
